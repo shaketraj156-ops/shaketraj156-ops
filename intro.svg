@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" xmlns:c2pa="http://c2pa.org/manifest">
+<style>
+text{font-family:Consolas,Menlo,monospace}
+.l{opacity:0;animation:in .5s forwards}
+.boot{animation:out .6s 3.2s forwards}
+.main{opacity:0;animation:pop 1s 3.6s forwards}
+.name{font:bold 76px Segoe UI,Arial,sans-serif;fill:url(#g)}
+.sub{font-size:22px;fill:#e2e8f0}
+.ln{stroke:#38bdf8;stroke-width:3;stroke-dasharray:500;stroke-dashoffset:500;animation:draw 1.2s 4.3s forwards}
+.s{animation:tw 3s infinite}
+.o{fill:none;stroke-width:2;transform-origin:450px 180px;animation:spin 14s linear infinite}
+@keyframes in{to{opacity:1}}
+@keyframes out{to{opacity:0}}
+@keyframes pop{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes tw{50%{opacity:.1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"><animate attributeName="stop-color" values="#38bdf8;#a78bfa;#f472b6;#38bdf8" dur="5s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#f472b6"><animate attributeName="stop-color" values="#f472b6;#38bdf8;#a78bfa;#f472b6" dur="5s" repeatCount="indefinite"/></stop></linearGradient></defs>
+<rect width="900" height="360" rx="18" fill="#0b1020"/>
+<circle class="s" cx="341" cy="87" r="1.5" fill="#94a3b8" style="animation-delay:-1.95s"/>
+<circle class="s" cx="84" cy="284" r="1" fill="#94a3b8" style="animation-delay:-1.10s"/>
+<circle class="s" cx="69" cy="269" r="1" fill="#94a3b8" style="animation-delay:-0.11s"/>
+<circle class="s" cx="454" cy="224" r="1" fill="#94a3b8" style="animation-delay:-0.72s"/>
+<circle class="s" cx="574" cy="227" r="1" fill="#94a3b8" style="animation-delay:-2.48s"/>
+<circle class="s" cx="136" cy="124" r="2" fill="#94a3b8" style="animation-delay:-1.88s"/>
+<circle class="s" cx="73" cy="305" r="2" fill="#94a3b8" style="animation-delay:-1.19s"/>
+<circle class="s" cx="236" cy="33" r="2" fill="#94a3b8" style="animation-delay:-2.58s"/>
+<circle class="s" cx="306" cy="224" r="1" fill="#94a3b8" style="animation-delay:-1.62s"/>
+<circle class="s" cx="594" cy="167" r="2" fill="#94a3b8" style="animation-delay:-2.45s"/>
+<circle class="s" cx="195" cy="62" r="2" fill="#94a3b8" style="animation-delay:-1.71s"/>
+<circle class="s" cx="202" cy="200" r="1" fill="#94a3b8" style="animation-delay:-1.64s"/>
+<circle class="s" cx="74" cy="298" r="1" fill="#94a3b8" style="animation-delay:-1.86s"/>
+<circle class="s" cx="518" cy="282" r="1.5" fill="#94a3b8" style="animation-delay:-2.33s"/>
+<circle class="s" cx="486" cy="309" r="1.5" fill="#94a3b8" style="animation-delay:-1.08s"/>
+<circle class="s" cx="264" cy="102" r="2" fill="#94a3b8" style="animation-delay:-2.34s"/>
+<circle class="s" cx="93" cy="304" r="1.5" fill="#94a3b8" style="animation-delay:-1.58s"/>
+<circle class="s" cx="361" cy="239" r="1.5" fill="#94a3b8" style="animation-delay:-1.83s"/>
+<circle class="s" cx="84" cy="70" r="2" fill="#94a3b8" style="animation-delay:-1.25s"/>
+<circle class="s" cx="785" cy="185" r="1" fill="#94a3b8" style="animation-delay:-2.80s"/>
+<circle class="s" cx="441" cy="30" r="2" fill="#94a3b8" style="animation-delay:-0.23s"/>
+<circle class="s" cx="581" cy="303" r="1.5" fill="#94a3b8" style="animation-delay:-1.02s"/>
+<circle class="s" cx="368" cy="314" r="1.5" fill="#94a3b8" style="animation-delay:-1.74s"/>
+<circle class="s" cx="477" cy="45" r="1" fill="#94a3b8" style="animation-delay:-2.83s"/>
+<circle class="s" cx="495" cy="350" r="1" fill="#94a3b8" style="animation-delay:-0.18s"/>
+<circle class="s" cx="728" cy="168" r="2" fill="#94a3b8" style="animation-delay:-1.73s"/>
+<circle class="s" cx="707" cy="238" r="1.5" fill="#94a3b8" style="animation-delay:-2.15s"/>
+<circle class="s" cx="694" cy="187" r="1" fill="#94a3b8" style="animation-delay:-2.82s"/>
+<circle class="s" cx="373" cy="96" r="2" fill="#94a3b8" style="animation-delay:-0.35s"/>
+<circle class="s" cx="70" cy="121" r="1.5" fill="#94a3b8" style="animation-delay:-0.39s"/>
+<circle class="s" cx="263" cy="213" r="1.5" fill="#94a3b8" style="animation-delay:-2.75s"/>
+<circle class="s" cx="518" cy="51" r="1" fill="#94a3b8" style="animation-delay:-1.35s"/>
+<circle class="s" cx="572" cy="152" r="1" fill="#94a3b8" style="animation-delay:-2.46s"/>
+<circle class="s" cx="573" cy="152" r="2" fill="#94a3b8" style="animation-delay:-1.25s"/>
+<circle class="s" cx="377" cy="204" r="1" fill="#94a3b8" style="animation-delay:-0.45s"/>
+<circle class="s" cx="190" cy="87" r="1" fill="#94a3b8" style="animation-delay:-1.98s"/>
+<circle class="s" cx="22" cy="258" r="2" fill="#94a3b8" style="animation-delay:-0.55s"/>
+<circle class="s" cx="298" cy="12" r="1" fill="#94a3b8" style="animation-delay:-1.26s"/>
+<circle class="s" cx="388" cy="322" r="2" fill="#94a3b8" style="animation-delay:-0.96s"/>
+<circle class="s" cx="138" cy="273" r="2" fill="#94a3b8" style="animation-delay:-1.96s"/>
+<circle class="s" cx="767" cy="37" r="1.5" fill="#94a3b8" style="animation-delay:-2.70s"/>
+<circle class="s" cx="808" cy="296" r="1.5" fill="#94a3b8" style="animation-delay:-1.19s"/>
+<circle class="s" cx="413" cy="63" r="1.5" fill="#94a3b8" style="animation-delay:-1.90s"/>
+<circle class="s" cx="73" cy="107" r="1" fill="#94a3b8" style="animation-delay:-2.95s"/>
+<circle class="s" cx="461" cy="93" r="1" fill="#94a3b8" style="animation-delay:-1.02s"/>
+<circle class="s" cx="63" cy="62" r="1" fill="#94a3b8" style="animation-delay:-1.70s"/>
+<circle class="s" cx="559" cy="61" r="1.5" fill="#94a3b8" style="animation-delay:-1.84s"/>
+<circle class="s" cx="82" cy="116" r="2" fill="#94a3b8" style="animation-delay:-1.13s"/>
+<circle class="s" cx="659" cy="139" r="1.5" fill="#94a3b8" style="animation-delay:-1.81s"/>
+<circle class="s" cx="495" cy="72" r="1" fill="#94a3b8" style="animation-delay:-2.55s"/>
+<circle class="s" cx="487" cy="255" r="1.5" fill="#94a3b8" style="animation-delay:-0.94s"/>
+<circle class="s" cx="157" cy="62" r="2" fill="#94a3b8" style="animation-delay:-1.03s"/>
+<circle class="s" cx="281" cy="255" r="2" fill="#94a3b8" style="animation-delay:-0.48s"/>
+<circle class="s" cx="33" cy="115" r="2" fill="#94a3b8" style="animation-delay:-1.09s"/>
+<circle class="s" cx="716" cy="288" r="1" fill="#94a3b8" style="animation-delay:-2.27s"/>
+<circle class="s" cx="315" cy="339" r="1" fill="#94a3b8" style="animation-delay:-2.09s"/>
+<circle class="s" cx="277" cy="275" r="1.5" fill="#94a3b8" style="animation-delay:-2.72s"/>
+<circle class="s" cx="374" cy="124" r="2" fill="#94a3b8" style="animation-delay:-1.62s"/>
+<circle class="s" cx="524" cy="178" r="2" fill="#94a3b8" style="animation-delay:-0.67s"/>
+<circle class="s" cx="840" cy="109" r="1" fill="#94a3b8" style="animation-delay:-2.45s"/>
+<g class="boot" font-size="22" fill="#4ade80">
+<text class="l" x="220" y="125" style="animation-delay:0.3s">$ booting shaket.dev ...</text>
+<text class="l" x="220" y="165" style="animation-delay:1.0s">[ok] loading full-stack modules</text>
+<text class="l" x="220" y="205" style="animation-delay:1.7s">[ok] loading AI/ML engine</text>
+<text class="l" x="220" y="245" style="animation-delay:2.3999999999999995s">[ok] access granted</text>
+</g><g class="main">
+<ellipse class="o" cx="450" cy="180" rx="360" ry="140" stroke="#1e3a5f" stroke-dasharray="12 18"/>
+<text class="name" x="450" y="185" text-anchor="middle">SHAKET RAJ</text>
+<line class="ln" x1="200" y1="212" x2="700" y2="212"/>
+<text class="sub" x="450" y="252" text-anchor="middle">Full-Stack Developer | AI &amp; ML Student</text></g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiNWZmNzFiMC04NGFlLTQyYjMtOWFhZC02MWNmYmZjNjY5NWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNy04evvJokvbLqaNRRfpaYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxOGJjMWY5MC1kNTcxLTRkZGItYTJiZi02YjJiMzE3YWU1OTFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoocQsoqW3DFDrlZJ/riKgZAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggWzXPMlW/Q2ZmgMLE+bSv5zG007aGUnxrZvuqq4uHXn2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLpzxlYqUFhjdGXLX4QkndMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIZHkifWerPE1cHGQni3C+NS99sFvfQ4881x2k1e6oMjZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR2ZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI1ZmY3MWIwLTg0YWUtNDJiMy05YWFkLTYxY2ZiZmM2Njk1Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRiNTkyNTY5LTg3M2EtNDE2MC1hYmViLTBhYTE1YTgwNWM2M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBbNc8yVb9DZmaAwsT5tK/nMbTTtoZSfGtm+6qri4defaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWBKjJWjQ4x9Ak1vxXPYm5zTJh5cGlB8qr/Kn9agCB0+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggi0CkgxJ5M5+wnXMmJmsi+mREFylO3batFF5IW6AdH5B0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPpoDEUykTI0Cp84TK+5+mXfo3nItsiAGFsMsJSMH49/sqq3vOEgVg1gCqTk3NbjBTbgTyK019Ago4W0nelqkog=</c2pa:manifest></metadata></svg>
