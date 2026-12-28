@@ -5,8 +5,8 @@
 
 <br/>
 
-<a href="www.linkedin.com/in/shaket-raj-22635a376"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="shaketraj156@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/shaket-raj-22635a376?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:shaketraj156@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.instagram.com/_saket.unfiltered?avpt=MWl3Y25heXB4Ym0weg=="><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=shaketraj156-ops&style=for-the-badge&color=blue&label=PROFILE+VIEWS" />
 
