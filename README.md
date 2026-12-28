@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="./intro.svg" width="100%" alt="Shaket Raj intro" />
+<img src="./hero.svg" width="100%" alt="Shaket Raj intro" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Full-Stack+Web+Apps;Learning+AI+%26+Machine+Learning;Hackathon+Builder;B.Tech+CSE+(AI+%26+ML)+%40+LNCT+Bhopal" />
 
 <br/>
 
