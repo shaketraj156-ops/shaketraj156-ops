@@ -2,7 +2,7 @@
 
 <img src="./intro.svg" width="100%" alt="Shaket Raj intro" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Full-Stack+Web+Apps;Learning+AI+%26+Machine+Learning;Hackathon+Builder;B.Tech+CSE+(AI+%26+ML)+%40+LNCT+Bhopal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Full-Stack+Web+Apps;Learning+AI+%26+Machine+Learning;Hackathon+Builder;B.Tech+CSE+(AI+%26+ML)+%40+LNCT+Bhopal" />
 
 <br/>
 
@@ -34,13 +34,6 @@ class ShaketRaj:
         return "Problem statement + deadline = working product"
 ```
 
-## 🚀 Featured Projects
-
-| Project | What it is |
-|---|---|
-| **Valid8** | AICTE approval workflow dashboard |
-| **SNAP** | Student Network and APAAR Portal |
-
 ## 💻 Tech Stack
 
 <div align="center">
@@ -53,12 +46,16 @@ class ShaketRaj:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shaketraj156-ops&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaketraj156-ops&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shaketraj156-ops&theme=tokyonight" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shaketraj156-ops&theme=tokyonight" />
 
 <img src="https://streak-stats.demolab.com?user=shaketraj156-ops&theme=tokyonight&hide_border=true" />
 
 </div>
+
+## 🧊 3D Contribution City
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
 
 ## 📈 Contribution Activity
 
