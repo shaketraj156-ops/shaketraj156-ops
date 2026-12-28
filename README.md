@@ -1,3 +1,6 @@
+<img src="./hero.svg" width="100%" alt="Shaket Raj" />
+
+<p align="center"><a href="https://shaketraj156-ops.github.io/shaketraj156-ops/"><img src="https://img.shields.io/badge/Visit_My_3D_Portfolio-7c3aed?style=for-the-badge" /></a></p>
 <div align="center">
 
 <img src="./hero.svg" width="100%" alt="Shaket Raj intro" />
