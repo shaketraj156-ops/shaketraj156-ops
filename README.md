@@ -20,18 +20,9 @@
 - 💬 Ask me about **React.js, Node.js, Flask, Supabase, PostgreSQL and WebRTC**
 - ⚡ Fun fact: Give me a problem statement and a deadline, and I'll ship a working product
 
-## 🧑‍💻 whoami
+## 🧑‍💻 Who I Am
 
-```python
-class ShaketRaj:
-    role      = "Full-Stack Developer"
-    education = "B.Tech CSE (AI & ML), LNCT Bhopal (2025-2029)"
-    stack     = ["React", "Node.js", "Flask", "Supabase", "MongoDB"]
-    learning  = ["Machine Learning", "AI Engineering"]
-
-    def motto(self):
-        return "Problem statement + deadline = working product"
-```
+<img src="./about3d.svg" width="100%" alt="Who I am" />
 
 ## 💻 Tech Stack
 
