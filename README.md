@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hero.svg" width="100%" alt="Shaket Raj" />
+<img src="./banner-4-neural-globe.svg" width="100%" alt="Shaket Raj" />
 
 <br/>
 
