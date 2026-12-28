@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shaket Raj | Full-Stack Developer</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:#050816;color:#e2e8f0;font-family:'Segoe UI',Arial,sans-serif;overflow-x:hidden}
+canvas{position:fixed;inset:0;z-index:-1}
+nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:18px 6%;backdrop-filter:blur(10px);z-index:2}
+a{color:inherit;text-decoration:none}nav a{margin-left:20px;font-weight:600}nav b{color:#22d3ee}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:90px 6%}
+h1{font-size:clamp(3rem,11vw,8rem);font-weight:900;color:#a78bfa;line-height:1.05;transition:transform .1s;
+text-shadow:1px 1px #6d28d9,2px 2px #6d28d9,3px 3px #5b21b6,4px 4px #5b21b6,5px 5px #4c1d95,6px 6px #4c1d95,7px 7px #3b0764,8px 8px #3b0764,0 0 45px #22d3ee}
+h2{font-size:clamp(1.8rem,5vw,3rem);margin-bottom:36px}
+#type{font:700 clamp(1rem,3.5vw,1.6rem) Consolas,monospace;color:#22d3ee;margin:22px 0;min-height:2em}
+.btn{display:inline-block;margin:8px;padding:14px 30px;border-radius:40px;font-weight:700;border:2px solid #22d3ee;box-shadow:0 6px 0 #0e7490;transition:.2s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 10px 0 #0e7490}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;width:100%;max-width:1000px}
+.card{padding:34px 24px;border-radius:20px;background:rgba(30,27,75,.65);border:1px solid var(--c);box-shadow:10px 12px 0 rgba(124,58,237,.35);transition:transform .15s;opacity:0;translate:0 50px}
+.card.on{opacity:1;translate:0 0;transition:transform .15s,opacity .7s,translate .7s}
+.card h3{color:var(--c);margin-bottom:12px;letter-spacing:2px;font-size:.9rem}.card p{font-size:1.15rem;font-weight:600}
+.planet{width:90px;height:90px;border-radius:50%;position:relative;margin-bottom:50px;background:radial-gradient(circle at 32% 30%,#fff,#22d3ee 22%,#1e1b4b 80%);box-shadow:0 0 40px #22d3ee88;animation:bob 4s ease-in-out infinite}
+.planet i{position:absolute;left:-35px;right:-35px;top:28px;height:34px;border:4px solid #f472b6;border-radius:50%;border-top-color:transparent;transform:rotate(-18deg)}
+@keyframes bob{50%{transform:translateY(-14px)}}
+</style></head><body>
+<canvas id="bg"></canvas>
+<nav><b>&lt;SR/&gt;</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<section>
+<div class="planet"><i></i></div>
+<h1 id="name">SHAKET RAJ</h1><div id="type"></div>
+<div><a class="btn" href="#contact">Hire / Collaborate</a><a class="btn" href="https://github.com/shaketraj156-ops">GitHub</a></div>
+</section>
+<section id="about"><h2>About Me</h2><div class="grid">
+<div class="card" style="--c:#22d3ee"><h3>EDUCATION</h3><p>B.Tech CSE (AI &amp; ML)<br>LNCT Bhopal, 2025–2029</p></div>
+<div class="card" style="--c:#a78bfa"><h3>ROLE</h3><p>Full-Stack Developer</p></div>
+<div class="card" style="--c:#f472b6"><h3>LEARNING</h3><p>Machine Learning &amp; AI Engineering</p></div>
+</div></section>
+<section id="skills"><h2>Skills</h2><div class="grid">
+<div class="card" style="--c:#22d3ee"><h3>LANGUAGES</h3><p>C++ · Python · JavaScript · HTML · CSS</p></div>
+<div class="card" style="--c:#a78bfa"><h3>FRAMEWORKS</h3><p>React.js · Node.js · Flask · WebRTC</p></div>
+<div class="card" style="--c:#f472b6"><h3>DATABASES</h3><p>MongoDB · PostgreSQL · Supabase</p></div>
+<div class="card" style="--c:#4ade80"><h3>TOOLS</h3><p>Git · GitHub · Vercel</p></div>
+</div></section>
+<section id="contact"><h2>Let's Build Something</h2><a class="btn" href="mailto:shaketraj156@gmail.com">shaketraj156@gmail.com</a></section>
+<script>
+const c=document.getElementById('bg'),x=c.getContext('2d');let W,H,mx=0,my=0;
+const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight};size();onresize=size;
+const P=[...Array(600)].map((_,i)=>{const y=1-2*(i+.5)/600,r=Math.sqrt(1-y*y),a=i*2.39996;return[r*Math.cos(a),y,r*Math.sin(a)]});
+const S=[...Array(160)].map(()=>[Math.random(),Math.random(),Math.random()*1.6+.3]);
+function draw(t){x.clearRect(0,0,W,H);
+x.fillStyle='#fff';for(const[a,b,s]of S){x.globalAlpha=.3+.5*Math.abs(Math.sin(t/900+a*20));x.fillRect(a*W,b*H,s,s)}
+const A=t/5000+mx,B=my+.3,R=Math.min(W,H)*.46;
+for(const[px,py,pz]of P){let X=px*Math.cos(A)+pz*Math.sin(A),Z=pz*Math.cos(A)-px*Math.sin(A),Y=py*Math.cos(B)-Z*Math.sin(B);Z=py*Math.sin(B)+Z*Math.cos(B);
+const k=3/(3-Z);x.globalAlpha=.12+.35*(Z+1)/2;x.fillStyle=Z>0?'#22d3ee':'#a78bfa';x.beginPath();x.arc(W/2+X*R*k,H/2+Y*R*k,1.8*k,0,7);x.fill()}
+x.globalAlpha=1;requestAnimationFrame(draw)}requestAnimationFrame(draw);
+const n=document.getElementById('name');
+addEventListener('pointermove',e=>{mx=(e.clientX/W-.5)*1.2;my=(e.clientY/H-.5)*.8;n.style.transform=`perspective(700px) rotateY(${mx*20}deg) rotateX(${-my*20}deg)`});
+document.querySelectorAll('.card').forEach(d=>{
+d.onpointermove=e=>{const r=d.getBoundingClientRect();d.style.transform=`perspective(600px) rotateY(${((e.clientX-r.left)/r.width-.5)*22}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*22}deg)`};
+d.onpointerleave=()=>d.style.transform='';
+new IntersectionObserver(([v])=>v.isIntersecting&&d.classList.add('on')).observe(d)});
+const roles=['Full-Stack Developer','AI & ML Student','Hackathon Builder'];let i=0,j=0,del=false;
+(function type(){const r=roles[i];j+=del?-1:1;document.getElementById('type').textContent='> '+r.slice(0,j)+'_';let w=del?40:80;
+if(!del&&j===r.length){del=true;w=1400}else if(del&&j===0){del=false;i=(i+1)%roles.length}setTimeout(type,w)})();
+</script></body></html>
