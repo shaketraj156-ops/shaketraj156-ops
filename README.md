@@ -4,8 +4,7 @@
 
 <br/>
 
-<a href="https://shaketraj156-ops.github.io/shaketraj156-ops/"><img src="https://img.shields.io/badge/Visit_My_3D_Portfolio-7c3aed?style=for-the-badge" /></a>
-
+<a href="https://shaketraj.vercel.app/"><img src="https://img.shields.io/badge/Visit_My_3D_Portfolio-7c3aed?style=for-the-badge" /></a>
 <br/>
 
 <a href="https://www.linkedin.com/in/shaket-raj-22635a376"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
